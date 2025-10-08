@@ -1,0 +1,94 @@
+# ==============================
+# Bitrix system folders
+# ==============================
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/stack_cache/
+/bitrix/tmp/
+/bitrix/updates/
+/bitrix/backup/
+/bitrix/html_pages/
+/bitrix/restore/
+/bitrix/restore_test/
+/bitrix/updates_rc/
+/bitrix/license_key.php
+/bitrix/.settings_extra.php
+/bitrix/modules/error.log
+/bitrix/modules/updater.log
+/bitrix/modules/marketplace/
+/bitrix/.access.php
+
+# ==============================
+# Local project folders
+# ==============================
+/local/cache/
+/local/tmp/
+/local/backup/
+/local/logs/
+/local/php_interface/dbconn.php
+/local/php_interface/init.php
+
+# ==============================
+# Uploads and temporary files
+# ==============================
+/upload/tmp/
+/upload/resize_cache/
+/upload/iblock_cache/
+/upload/1c_exchange/
+/upload/import/
+/upload/logs/
+/upload/tmp_log/
+/upload/backup/
+/upload/*
+
+# Разрешаем оставлять пустые каталоги с заглушками
+!/upload/index.html
+!/upload/.gitkeep
+
+# ==============================
+# Logs and temp files
+# ==============================
+*.log
+*.bak
+*.old
+*.swp
+*.swo
+*.orig
+*.rej
+
+# ==============================
+# OS and editor files
+# ==============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# IDE and project settings
+/.idea/
+/.vscode/
+/nbproject/
+/*.sublime-workspace
+/*.sublime-project
+
+# ==============================
+# Access and security files
+# ==============================
+/.htpasswd
+/.htaccess.local
+/.user.ini
+/.env
+/.env.local
+
+# ==============================
+# Backups and archives
+# ==============================
+*.zip
+*.tar
+*.gz
+*.tgz
+*.7z
+*.rar
+*.bak
+*.tmp
